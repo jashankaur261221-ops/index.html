@@ -1,6 +1,9 @@
 h3{
-    color:darkblue
+    color:rgba(12, 12, 12, 0.972);
 }
 body{
-    background-color: rgb(35, 154, 156);
+    background-color: rgba(25, 230, 230, 0.885);
+}
+a {
+    color: rgba(12, 12, 125, 0.917); 
 }
